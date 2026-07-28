@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: gilroy, sans-serif;
+      }
+
+      html,
+      body {
+        height: 100vh;
+        width: 100vw;
+        /* Same BG Color as Button BG Color  */
+        background-color: rgb(218, 209, 209);
+        margin: 3rem;
+      }
+      button {
+        border: none;
+        font-size: 2rem;
+        padding: 2rem;
+        display: block;
+        margin-top: 100px;
+        border-radius: 12px;
+        color: rgb(105, 100, 100);
+        background-color: rgb(218, 209, 209);
+      }
+
+      #btn-1 {
+        /* Properties for Neuromorphism */
+        box-shadow:
+          8px 8px 16px #9b9696,
+          -8px -8px 16px white;
+      }
+      #btn-2 {
+        /* Inverse */
+        box-shadow:
+          inset 8px 8px 16px #bebebe,
+          inset -8px -8px 16px #ffffff;
+      }
+
+      #night-shade {
+        margin-top: 100px;
+        background-color: #6a368b;
+        width: 300px;
+        border-radius: 20px;
+        height: 300px;
+        display: flex;
+        justify-content: center;
+        align-items: baseline;
+      }
+      #night-shade button {
+        background-color: #6a368b;
+        color: white;
+        box-shadow:
+          inset 2px 2px 10px #250f32,
+          inset -2px 2px 10px #653683;
+      }
+    </style>
+  </head>
+  <body>
+    <button id="btn-1">Click Here</button>
+    <button id="btn-2">Click Here</button>
+
+    <div id="night-shade">
+      <button>Click Here</button>
+    </div>
+  </body>
+</html>

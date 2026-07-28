@@ -1,0 +1,61 @@
+:root {
+  /* ===========================
+      PRIMARY COLORS
+  ============================ */
+  --primary: #1E73BE;
+  --primary-dark: #155A9C;
+  --primary-light: #4A90E2;
+
+  /* Sidebar */
+  --sidebar-bg: #1D67A9;
+  --sidebar-hover: #2C7BE5;
+  --sidebar-text: #E8F2FC;
+  --sidebar-icon: #C6D9F3;
+
+  /* Main Background */
+  --body-bg: #F5F7FB;
+  --card-bg: #FFFFFF;
+
+  /* Hero Section */
+  --hero-bg: linear-gradient(135deg,#1E73BE,#135C9E);
+
+  /* Text */
+  --text-primary: #1F2937;
+  --text-secondary: #6B7280;
+  --text-light: #FFFFFF;
+
+  /* Borders */
+  --border: #E5E7EB;
+
+  /* Success */
+  --green: #22C55E;
+  --green-light: #DDF8E8;
+
+  /* Warning */
+  --orange: #FF9800;
+  --orange-light: #FFF2DD;
+
+  /* Danger */
+  --red: #EF4444;
+  --red-light: #FDE8E8;
+
+  /* Purple */
+  --purple: #A855F7;
+  --purple-light: #F4E9FD;
+
+  /* Blue Cards */
+  --blue-card: #F3F9FF;
+
+  /* Shadows */
+  --shadow-sm: 0 4px 10px rgba(0,0,0,.05);
+  --shadow-md: 0 8px 20px rgba(0,0,0,.08);
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+
+  /* Transition */
+  --transition: .3s ease;
+}

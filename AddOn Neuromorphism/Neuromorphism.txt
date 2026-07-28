@@ -1,0 +1,37 @@
+What is Neumorphism Design Pattern
+
+Neumorphism is a UI design style that combines skeuomorphism (realistic objects) and flat design. It creates soft, raised* or inset* elements using subtle shadows*.
+
+
+*** Key Characteristics ***
+Soft background (usually light gray)
+Same color for -background and -components
+Uses two shadows (x and y )
+Light shadow
+Dark shadow
+Rounded corners
+
+
+
+
+
+
+
+CSS Properties to Remember=================
+
+box-shadow: x y radius color , -x -y radius color
+
+
+background: #e0e0e0;
+
+box-shadow:
+8px 8px 15px #bebebe,
+-8px -8px 15px #ffffff;
+
+border-radius: 15px;
+
+
+
+
+
+

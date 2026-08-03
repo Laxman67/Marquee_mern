@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+        padding: 2rem;
+        font-size: 5rem;
+        color: blue;
+        text-shadow: 3px 3px 5px rgb(229, 186, 15);
+      }
+      #container-water-mark {
+        background: url('https://cockroachjantapartyorg.com/logo.png');
+        background-repeat: no-repeat;
+        background-size: contain;
+        width: 50%;
+        margin: 50px auto;
+        height: 100%;
+        box-sizing: border-box;
+        /* background-color: aqua; */
+        position: absolute;
+        top: 0px;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: -1;
+        filter: grayscale(300%);
+        transform: scale(1);
+      }
+      #box {
+        /* margin: 200px; */
+        /* width: 100px;
+        height: 100px; */
+        /* background-color: red; */
+        /* Border can also be applied to each side */
+        /* border-right: 10px solid blue;
+        border-left: 10px solid yellow;
+        border-bottom: 10px solid green;
+        border-top: 10px solid black; */
+
+        transition-property: all;
+        transition-duration: 0.5s;
+        transition-timing-function: ease-in-out;
+        transition-delay: 0.2s;
+        /* tra */
+      }
+      #box:hover {
+        /* transform: rotate(1turn); */
+        /* transform: scale(5); */
+        /* transform: skew(15deg, 90deg); */
+        /* transform: rotate(0.25turn) scale(1.2) skew(15deg, 15deg)
+          translate(100px, 100px); */
+        /*
+        filter: contrast(200%);
+        filter: grayscale(10%); */
+        /* filter: grayscale(30%); */
+
+        /* rotate: 20deg;
+        translate: 100px 100px; */
+        translate: 0px 100px;
+        opacity: 0.1;
+      }
+      #spinner {
+        margin: 100px 100px;
+        width: 100px;
+        height: 100px;
+        /* opacity: 0.5; */
+        border-radius: 50%;
+        /* border: 30px dotted rgb(8, 94, 141); */
+        border-top: 30px dotted red;
+        border-left: 30px dotted green;
+        border-right: 30px dotted blue;
+        border-bottom: 30px dotted yellow;
+        animation-name: spin;
+        animation-timing-function: ease-out;
+        animation-iteration-count: infinite;
+        animation-duration: 2s;
+
+        background: url(image-removebg-preview\ \(1\).png);
+        background-position: center;
+        background-size: contain;
+        background-repeat: no-repeat;
+        transition: all 0.5s ease-in;
+      }
+      #spinner:hover {
+        filter: grayscale(100%);
+      }
+      @keyframes spin {
+        from {
+          transform: rotate(0deg);
+        }
+        to {
+          transform: rotate(360deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container-water-mark"></div>
+    <span
+      >Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur
+      voluptatibus vitae dicta molestiae, rem impedit. Inventore quis quod
+      beatae recusandae saepe.</span
+    >
+    <!-- <div id="spinner"></div> -->
+  </body>
+</html>

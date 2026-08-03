@@ -71,7 +71,7 @@ html,
 body {
   display: grid;
   grid-template-columns: 200px 1fr;
-  grid-template-rows: 100px 1fr 100px;
+  grid-template-rows: 100px 1fr;
   height: 100vh;
   width: 100vw;
   grid-template-areas:
@@ -83,6 +83,8 @@ header {
   grid-area: header;
   background-color: white;
   border-bottom: 2px solid rgb(195, 185, 185);
+  position: sticky;
+  top: 0px;
 }
 aside {
   grid-area: aside;
@@ -91,6 +93,8 @@ aside {
 main {
   grid-area: main;
   background-color: var(--blue-card);
+  max-height: 100vh;
+  overflow-y: scroll;
 }
 
 /* Icon Deign Pattern */

@@ -3,6 +3,8 @@
   margin: 0;
 }
 
+#header .nav ul li.active > a:hover {
+}
 div {
   width: 400px;
   height: 150px;
